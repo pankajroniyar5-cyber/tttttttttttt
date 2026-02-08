@@ -1,0 +1,34 @@
+DATABASE NAME CHANGED - INSTRUCTIONS
+
+OLD NAME: everest_select
+NEW NAME: everest_ecommerce
+
+The database name has been changed because "everest_select" already exists.
+
+WHAT TO DO:
+
+1. IMPORT THE NEW DATABASE:
+   - Open phpMyAdmin (http://localhost/phpmyadmin)
+   - Click "Import" tab
+   - Choose "database.sql" file
+   - Click "Go"
+
+2. VERIFY DATABASE:
+   - You should see "everest_ecommerce" in the database list
+   - It should contain 9 tables: admins, categories, products, customers, orders, order_items, payments, site_settings, cart
+
+3. TEST THE WEBSITE:
+   - Go to: http://localhost/whiteyyyy/diagnose.php
+   - This will verify everything is working
+
+4. ACCESS THE SITE:
+   - Customer Portal: http://localhost/whiteyyyy/
+   - Admin Panel: http://localhost/whiteyyyy/admin/
+   - Admin Login: admin / A11
+
+FILES UPDATED:
+- database.sql (new database name)
+- config/database.php (new database name)
+- All diagnostic tools updated
+
+The white screen issue should now be resolved after importing the database.
